@@ -1,0 +1,13 @@
+# 构建中间产物（仓库只保留源码与成品脚本）
+device/sfbuild/*.o
+device/sfbuild/imgui_sf_v14
+device/audio.mp3
+device/sfbuild/dextools/classes/
+device/sfbuild/dextools/android.jar
+device/sfbuild/dextools/r8.jar
+__pycache__/
+*.pyc
+server/state.json
+server/shots/
+server/media/
+.DS_Store
